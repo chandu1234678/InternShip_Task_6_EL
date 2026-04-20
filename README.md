@@ -31,6 +31,24 @@ python knn_classification.py
 - **Cross-Validation**: ~96%
 - **Perfect classification** for most samples
 
+## 📸 Visualizations
+
+### Exploratory Data Analysis
+![EDA Analysis](eda_analysis.png)
+*Class distribution, feature distributions, pairplot showing species separation, and correlation heatmap*
+
+### K Optimization
+![K Optimization](k_optimization.png)
+*Accuracy vs K value plot showing optimal K selection and cross-validation scores*
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+*Detailed confusion matrix showing classification performance across all three Iris species*
+
+### Decision Boundary
+![Decision Boundary](decision_boundary.png)
+*2D visualization of KNN decision boundaries using the two most important features*
+
 ## 💡 What I Learned
 - Instance-based learning
 - Euclidean distance calculation
